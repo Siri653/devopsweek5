@@ -7,9 +7,9 @@ public class Factorial{
         return fact;
     }
     public static void main(String[] args) {
-        Factorial f=new Factorial();
+        //Factorial f=new Factorial();
         int n=5;
-        int res=f.cal(n);
+        int res=Factorial.cal(n);
         System.out.println("Factorial Program");
         System.out.println("Factorial of "+n + "="+ res);
     }
